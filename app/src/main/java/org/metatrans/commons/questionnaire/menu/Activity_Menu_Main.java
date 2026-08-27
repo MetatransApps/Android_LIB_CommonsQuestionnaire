@@ -2,7 +2,6 @@ package org.metatrans.commons.questionnaire.menu;
 
 
 import org.metatrans.commons.Activity_Base_Ads_Banner;
-import org.metatrans.commons.DebugTags;
 import org.metatrans.commons.IEarnedRewardCallback;
 import org.metatrans.commons.app.Application_Base;
 import org.metatrans.commons.cfg.menu.Config_MenuMain_Base;
@@ -10,7 +9,7 @@ import org.metatrans.commons.cfg.menu.Config_MenuMain_Melody;
 import org.metatrans.commons.cfg.menu.IConfigurationMenu_Main;
 import org.metatrans.commons.cfg.sound.Config_MenuMain_Sound;
 import org.metatrans.commons.menu.Activity_Menu_Main_Base;
-import org.metatrans.commons.questionnaire.R;
+import org.metatrans.commons.R;
 import org.metatrans.commons.ui.Toast_Base;
 
 import java.util.ArrayList;

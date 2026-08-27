@@ -5,7 +5,7 @@ import org.metatrans.commons.app.Application_Base;
 import org.metatrans.commons.cfg.colours.ConfigurationUtils_Colours;
 import org.metatrans.commons.cfg.colours.IConfigurationColours;
 import org.metatrans.commons.engagement.leaderboards.View_Achievements_And_Leaderboards_Base;
-import org.metatrans.commons.questionnaire.R;
+import org.metatrans.commons.R;
 import org.metatrans.commons.questionnaire.api.IConfigurationQuestion_ImageButtons;
 import org.metatrans.commons.questionnaire.api.IConfigurationQuestion_ImageQuestion;
 import org.metatrans.commons.questionnaire.api.IConfigurationQuestion_TextButtons;

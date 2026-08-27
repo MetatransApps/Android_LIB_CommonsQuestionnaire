@@ -3,7 +3,7 @@ package org.metatrans.commons.questionnaire.main;
 
 import org.metatrans.commons.Alerts_Base;
 import org.metatrans.commons.app.Application_Base;
-import org.metatrans.commons.questionnaire.R;
+import org.metatrans.commons.R;
 import org.metatrans.commons.questionnaire.model.GameData;
 
 import android.app.AlertDialog;

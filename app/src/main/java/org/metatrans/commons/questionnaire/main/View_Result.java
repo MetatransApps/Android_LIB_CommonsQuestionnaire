@@ -4,7 +4,7 @@ package org.metatrans.commons.questionnaire.main;
 import org.metatrans.commons.app.Application_Base;
 import org.metatrans.commons.cfg.colours.IConfigurationColours;
 import org.metatrans.commons.questionnaire.Activity_Base_Questionnaire;
-import org.metatrans.commons.questionnaire.R;
+import org.metatrans.commons.R;
 import org.metatrans.commons.questionnaire.model.BestResults;
 import org.metatrans.commons.questionnaire.model.GameData;
 import org.metatrans.commons.questionnaire.model.GameResult;
