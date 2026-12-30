@@ -7,6 +7,7 @@ import org.metatrans.commons.Activity_Base;
 import org.metatrans.commons.ads.api.IAdsConfiguration;
 import org.metatrans.commons.app.Application_Base;
 import org.metatrans.commons.app.Application_Base_Ads;
+import org.metatrans.commons.engagement.reminders.ReminderEvents;
 import org.metatrans.commons.IActivityInterstitial;
 import org.metatrans.commons.events.api.IEventsManager;
 import org.metatrans.commons.questionnaire.Activity_Base_Questionnaire;
@@ -236,6 +237,9 @@ public abstract class Activity_Question extends Activity_Base_Questionnaire impl
 				eventsManager.handleGameEvents_OnFinish(this, getGameData(), getUserSettings(), -1);
 
 				storeData();
+
+				//Inactivity reminders (opt-in per application): a completed test makes the user eligible
+				ReminderEvents.onEvent(this, ReminderEvents.EVENT_TEST_COMPLETED);
 			}
 
 
